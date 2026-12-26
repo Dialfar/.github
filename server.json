@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Dialfar/dialfar",
+  "title": "Dialfar",
+  "description": "Price any international call, find numbers that work from abroad, and call from the chat.",
+  "version": "1.2.0",
+  "websiteUrl": "https://docs.dialfar.com/mcp",
+  "repository": {
+    "url": "https://github.com/Dialfar/.github",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dialfar.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer df_... with an API key from dialfar.com, Settings, AI & MCP API keys. Claude and ChatGPT sign in with OAuth and need no key.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

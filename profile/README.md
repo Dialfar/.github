@@ -1,6 +1,6 @@
 # Dialfar
 
-Call mobiles and landlines abroad from your browser, with prepaid credit and the price shown before you dial: [dialfar.com](https://dialfar.com).
+[Dialfar](https://dialfar.com) lets you call mobiles and landlines abroad from your browser. You pay from prepaid credit and see the price before you dial.
 
 Dialfar has two developer interfaces. The full documentation is at [docs.dialfar.com](https://docs.dialfar.com).
 
@@ -9,7 +9,7 @@ Dialfar has two developer interfaces. The full documentation is at [docs.dialfar
 | REST API | `https://dialfar.com/api/v1` | Your code. [Quickstart](https://docs.dialfar.com) · [API reference](https://docs.dialfar.com/api-reference) · [OpenAPI](https://docs.dialfar.com/api/openapi) |
 | MCP server | `https://dialfar.com/api/mcp` | Claude, ChatGPT, Claude Code, Cursor. [Setup](https://docs.dialfar.com/mcp) · [Tools](https://docs.dialfar.com/tools) |
 
-Both are free to use. Calls are paid from prepaid credit. Neither places a call for a program: a call starts when a person presses Call.
+Both are free to use, and you pay for calls from prepaid credit. A call starts when you press Call, on dialfar.com or in the Dialfar phone inside your assistant. No program can place one for you.
 
 ## What you get
 
@@ -20,7 +20,7 @@ Both are free to use. Calls are paid from prepaid credit. Neither places a call 
 
 ## Get a key
 
-Create an account on [dialfar.com](https://dialfar.com), open **Settings → AI & MCP API keys** and create a key. It starts with `df_` and is shown only once.
+Create an account on [dialfar.com](https://dialfar.com) and open **Settings**. Under **AI & MCP API keys** you create a key. It starts with `df_`, and we show it only once.
 
 ```bash
 export DIALFAR_API_KEY="df_..."
@@ -31,8 +31,7 @@ curl -G https://dialfar.com/api/v1/numbers/lookup \
 
 ## Examples
 
-- [`examples/`](https://github.com/Dialfar/.github/tree/main/examples): the same three requests in curl, JavaScript and Python
-- [`clients/`](https://github.com/Dialfar/.github/tree/main/clients): ready-made MCP configurations for Claude Code and Cursor
+The [`examples`](https://github.com/Dialfar/.github/tree/main/examples) folder has three requests in curl, JavaScript and Python. The [`clients`](https://github.com/Dialfar/.github/tree/main/clients) folder has the MCP setup for Claude Code and Cursor.
 
 ## Support
 
