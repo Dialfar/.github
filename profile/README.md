@@ -2,7 +2,7 @@
 
 Call mobiles and landlines abroad from your browser, with prepaid credit and the price shown before you dial: [dialfar.com](https://dialfar.com).
 
-This repository holds client configurations and examples for Dialfar's two developer interfaces. The full documentation is at [docs.dialfar.com](https://docs.dialfar.com).
+Dialfar has two developer interfaces. The full documentation is at [docs.dialfar.com](https://docs.dialfar.com).
 
 | | Address | For |
 |---|---|---|
@@ -29,10 +29,10 @@ curl -G https://dialfar.com/api/v1/numbers/lookup \
   -H "Authorization: Bearer $DIALFAR_API_KEY"
 ```
 
-## In this repository
+## Examples
 
-- [`examples/`](examples): the same three requests in curl, JavaScript and Python
-- [`clients/`](clients): ready-made MCP configurations for Claude Code and Cursor
+- [`examples/`](https://github.com/Dialfar/.github/tree/main/examples): the same three requests in curl, JavaScript and Python
+- [`clients/`](https://github.com/Dialfar/.github/tree/main/clients): ready-made MCP configurations for Claude Code and Cursor
 
 ## Support
 
