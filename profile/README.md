@@ -67,6 +67,7 @@ Dialfar can't call emergency numbers. Use a local phone for those.
 | [sdk-python](https://github.com/Dialfar/sdk-python) | Python SDK, sync and async ([docs](https://docs.dialfar.com/sdks/python)) | `pip install dialfar` |
 | [cli](https://github.com/Dialfar/cli) | The `dialfar` command ([docs](https://docs.dialfar.com/cli)) | `npm install -g @dialfar/cli` |
 | [dialfar-mcp](https://github.com/Dialfar/dialfar-mcp) | MCP setup for every client ([docs](https://docs.dialfar.com/mcp)) | `https://dialfar.com/api/mcp` |
+| [openclaw-skill](https://github.com/Dialfar/openclaw-skill) | Skill for OpenClaw agents ([docs](https://docs.dialfar.com/integrations/openclaw)) | `openclaw skills install @markolo10/dialfar` |
 
 Without a repository of their own:
 
