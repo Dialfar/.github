@@ -59,17 +59,20 @@ No program can place a call for you. It starts when you press **Call**, on dialf
 
 Dialfar can't call emergency numbers. Use a local phone for those.
 
-## Packages and servers
+## Packages and integrations
 
-| What | Where | Docs |
+| Repository | What it is | Get it |
 | --- | --- | --- |
-| TypeScript SDK | [`@dialfar/sdk`](https://www.npmjs.com/package/@dialfar/sdk) on npm | [TypeScript](https://docs.dialfar.com/sdks/typescript) |
-| Python SDK, sync and async | [`dialfar`](https://pypi.org/project/dialfar/) on PyPI | [Python](https://docs.dialfar.com/sdks/python) |
-| CLI | [`@dialfar/cli`](https://www.npmjs.com/package/@dialfar/cli) on npm | [CLI](https://docs.dialfar.com/cli) |
-| REST API | `https://dialfar.com/api/v1` | [Reference](https://docs.dialfar.com/api-reference) · [OpenAPI](https://dialfar.com/api/v1/openapi.json) |
-| MCP server | `https://dialfar.com/api/mcp` | [Setup for each client](https://github.com/Dialfar/.github/tree/main/clients) |
-| MCP server for the docs, no key needed | `https://docs.dialfar.com/api/mcp` | [Documentation server](https://docs.dialfar.com/mcp#documentation-mcp-server) |
-| Agent skill | [`SKILL.md`](https://dialfar.com/.well-known/agent-skills/dialfar/SKILL.md) | |
+| [sdk](https://github.com/Dialfar/sdk) | TypeScript SDK ([docs](https://docs.dialfar.com/sdks/typescript)) | `npm install @dialfar/sdk` |
+| [sdk-python](https://github.com/Dialfar/sdk-python) | Python SDK, sync and async ([docs](https://docs.dialfar.com/sdks/python)) | `pip install dialfar` |
+| [cli](https://github.com/Dialfar/cli) | The `dialfar` command ([docs](https://docs.dialfar.com/cli)) | `npm install -g @dialfar/cli` |
+| [dialfar-mcp](https://github.com/Dialfar/dialfar-mcp) | MCP setup for every client ([docs](https://docs.dialfar.com/mcp)) | `https://dialfar.com/api/mcp` |
+
+Without a repository of their own:
+
+- **REST API:** `https://dialfar.com/api/v1`, with a [reference](https://docs.dialfar.com/api-reference) and an [OpenAPI document](https://dialfar.com/api/v1/openapi.json)
+- **MCP server for the docs:** `https://docs.dialfar.com/api/mcp`, read-only, [no key needed](https://docs.dialfar.com/mcp#documentation-mcp-server)
+- **Agent skill:** [`SKILL.md`](https://dialfar.com/.well-known/agent-skills/dialfar/SKILL.md) teaches an agent to use the API
 
 Both MCP servers are in the [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.dialfar), as `com.dialfar/mcp` and `com.dialfar/docs`.
 
@@ -95,4 +98,4 @@ See the [rates](https://dialfar.com/rates) for each country and [Prices and Bill
 
 ## Support
 
-Write to [support@dialfar.com](mailto:support@dialfar.com), or [open an issue](https://github.com/Dialfar/.github/issues).
+Write to [support@dialfar.com](mailto:support@dialfar.com), or open an issue in the repository it belongs to.
